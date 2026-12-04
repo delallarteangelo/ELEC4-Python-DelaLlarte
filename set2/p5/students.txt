@@ -1,0 +1,5 @@
+1|Juan Cruz|BSIT-4A|88.50
+2|Maria Santos|BSIT-4A|91.25
+3|Pedro Reyes|BSIT-4A|82.50
+4|Ana Lim|BSIT-4B|85.75
+5|Luis Garcia|BSIT-4C|76.50
